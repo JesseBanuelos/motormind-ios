@@ -13,6 +13,13 @@
 		000000000000000000000013 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000B /* RootTabView.swift */; };
 		000000000000000000000014 /* AppLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000C /* AppLaunchTests.swift */; };
 		000000000000000000000015 /* MotorMindUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* MotorMindUITests.swift */; };
+		000000000000000000000098 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000099 /* OnboardingView.swift */; };
+		00000000000000000000009A /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000009B /* AuthViewModel.swift */; };
+		00000000000000000000009C /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000009D /* AuthView.swift */; };
+		00000000000000000000009E /* MockAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000009F /* MockAuthService.swift */; };
+		0000000000000000000000A7 /* MockAuthSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A8 /* MockAuthSessionStore.swift */; };
+		0000000000000000000000A3 /* AuthFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A4 /* AuthFlowTests.swift */; };
+		0000000000000000000000A5 /* OnboardingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A6 /* OnboardingUITests.swift */; };
 		000000000000000000000090 /* Vehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000081 /* Vehicle.swift */; };
 		000000000000000000000091 /* DiagnosticCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000082 /* DiagnosticCode.swift */; };
 		000000000000000000000092 /* MaintenanceRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000083 /* MaintenanceRecommendation.swift */; };
@@ -34,6 +41,13 @@
 		00000000000000000000000E /* MotorMindTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MotorMindTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		000000000000000000000016 /* MotorMindUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotorMindUITests.swift; sourceTree = "<group>"; };
 		000000000000000000000017 /* MotorMindUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MotorMindUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000099 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		00000000000000000000009B /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		00000000000000000000009D /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		00000000000000000000009F /* MockAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthService.swift; sourceTree = "<group>"; };
+		0000000000000000000000A8 /* MockAuthSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthSessionStore.swift; sourceTree = "<group>"; };
+		0000000000000000000000A4 /* AuthFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthFlowTests.swift; sourceTree = "<group>"; };
+		0000000000000000000000A6 /* OnboardingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingUITests.swift; sourceTree = "<group>"; };
 		000000000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		000000000000000000000081 /* Vehicle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vehicle.swift; sourceTree = "<group>"; };
 		000000000000000000000082 /* DiagnosticCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticCode.swift; sourceTree = "<group>"; };
@@ -103,11 +117,56 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000005 /* App */,
+				0000000000000000000000B0 /* Features */,
+				0000000000000000000000B3 /* Infrastructure */,
 				0000000000000000000000A0 /* Domain */,
 				000000000000000000000024 /* Resources */,
 				000000000000000000000006 /* Shared */,
 			);
 			path = MotorMind;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000B0 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				0000000000000000000000B1 /* Auth */,
+				0000000000000000000000B2 /* Onboarding */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000B1 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000009D /* AuthView.swift */,
+				00000000000000000000009B /* AuthViewModel.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000B2 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000099 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000B3 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				0000000000000000000000B4 /* Mocks */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000B4 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				0000000000000000000000A8 /* MockAuthSessionStore.swift */,
+				00000000000000000000009F /* MockAuthService.swift */,
+			);
+			path = Mocks;
 			sourceTree = "<group>";
 		};
 		0000000000000000000000A0 /* Domain */ = {
@@ -178,6 +237,7 @@
 			isa = PBXGroup;
 			children = (
 				00000000000000000000000C /* AppLaunchTests.swift */,
+				0000000000000000000000A4 /* AuthFlowTests.swift */,
 				000000000000000000000088 /* DomainModelTests.swift */,
 			);
 			path = MotorMindTests;
@@ -187,6 +247,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000016 /* MotorMindUITests.swift */,
+				0000000000000000000000A6 /* OnboardingUITests.swift */,
 			);
 			path = MotorMindUITests;
 			sourceTree = "<group>";
@@ -295,6 +356,11 @@
 				000000000000000000000010 /* MotorMindApp.swift in Sources */,
 				000000000000000000000011 /* AppEnvironment.swift in Sources */,
 				000000000000000000000012 /* AppRouter.swift in Sources */,
+				000000000000000000000098 /* OnboardingView.swift in Sources */,
+				00000000000000000000009A /* AuthViewModel.swift in Sources */,
+				00000000000000000000009C /* AuthView.swift in Sources */,
+				0000000000000000000000A7 /* MockAuthSessionStore.swift in Sources */,
+				00000000000000000000009E /* MockAuthService.swift in Sources */,
 				000000000000000000000013 /* RootTabView.swift in Sources */,
 				000000000000000000000090 /* Vehicle.swift in Sources */,
 				000000000000000000000091 /* DiagnosticCode.swift in Sources */,
@@ -311,6 +377,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				000000000000000000000014 /* AppLaunchTests.swift in Sources */,
+				0000000000000000000000A3 /* AuthFlowTests.swift in Sources */,
 				000000000000000000000097 /* DomainModelTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -320,6 +387,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				000000000000000000000015 /* MotorMindUITests.swift in Sources */,
+				0000000000000000000000A5 /* OnboardingUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

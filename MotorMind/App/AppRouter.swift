@@ -1,12 +1,26 @@
-struct AppRouter {
+import Observation
+
+@Observable
+final class AppRouter {
     enum RootDestination: Equatable {
         case onboarding
+        case auth
         case tabs
     }
 
-    let environment: AppEnvironment
+    var didCompleteOnboarding = false
 
-    var rootDestination: RootDestination {
-        environment.isSignedIn ? .tabs : .onboarding
+    init() {}
+
+    func completeOnboarding() {
+        didCompleteOnboarding = true
+    }
+
+    func rootDestination(currentSession: AuthSession?) -> RootDestination {
+        if currentSession != nil {
+            return .tabs
+        }
+
+        return didCompleteOnboarding ? .auth : .onboarding
     }
 }

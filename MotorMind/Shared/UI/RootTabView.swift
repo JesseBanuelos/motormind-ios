@@ -1,31 +1,22 @@
+import Observation
 import SwiftUI
 
 struct RootTabView: View {
-    let router: AppRouter
+    @Bindable var router: AppRouter
+    @Bindable var authSessionStore: MockAuthSessionStore
+    let authService: MockAuthService
 
     var body: some View {
-        switch router.rootDestination {
+        switch router.rootDestination(currentSession: authSessionStore.currentSession) {
         case .onboarding:
-            onboardingView
+            OnboardingView {
+                router.completeOnboarding()
+            }
+        case .auth:
+            AuthView(authService: authService)
         case .tabs:
             signedInTabs
         }
-    }
-
-    private var onboardingView: some View {
-        VStack(spacing: 16) {
-            Image(systemName: "car.fill")
-                .font(.system(size: 48, weight: .semibold))
-                .foregroundStyle(.tint)
-
-            Text("MotorMind")
-                .font(.largeTitle.bold())
-
-            Text("Understand your car in plain English.")
-                .multilineTextAlignment(.center)
-                .foregroundStyle(.secondary)
-        }
-        .padding()
     }
 
     private var signedInTabs: some View {
