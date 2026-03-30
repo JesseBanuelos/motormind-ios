@@ -5,6 +5,7 @@ struct RootTabView: View {
     @Bindable var router: AppRouter
     @Bindable var authSessionStore: MockAuthSessionStore
     let authService: MockAuthService
+    @State private var vehicleRepository = MockVehicleRepository()
 
     var body: some View {
         switch router.rootDestination(currentSession: authSessionStore.currentSession) {
@@ -21,7 +22,7 @@ struct RootTabView: View {
 
     private var signedInTabs: some View {
         TabView {
-            placeholderTab(title: "Garage", systemImage: "car.fill")
+            GarageView(vehicleRepository: vehicleRepository)
                 .tabItem {
                     Label("Garage", systemImage: "car.fill")
                 }
