@@ -22,6 +22,8 @@
 		0000000000000000000000A5 /* OnboardingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A6 /* OnboardingUITests.swift */; };
 		0000000000000000000000A9 /* GarageViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000AA /* GarageViewModelTests.swift */; };
 		0000000000000000000000BC /* ScannerSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000BD /* ScannerSessionTests.swift */; };
+		0000000000000000000000C9 /* OBDCommandCodecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000CA /* OBDCommandCodecTests.swift */; };
+		0000000000000000000000CB /* DiagnosticDecoderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000CC /* DiagnosticDecoderTests.swift */; };
 		0000000000000000000000AB /* GarageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000AC /* GarageView.swift */; };
 		0000000000000000000000AD /* GarageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000AE /* GarageViewModel.swift */; };
 		0000000000000000000000AF /* VehicleCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000B9 /* VehicleCardView.swift */; };
@@ -29,6 +31,7 @@
 		0000000000000000000000B7 /* MockVehicleRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000B6 /* MockVehicleRepository.swift */; };
 		000000000000000000000090 /* Vehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000081 /* Vehicle.swift */; };
 		000000000000000000000091 /* DiagnosticCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000082 /* DiagnosticCode.swift */; };
+		0000000000000000000000CD /* DiagnosticDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000CE /* DiagnosticDecoder.swift */; };
 		000000000000000000000092 /* MaintenanceRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000083 /* MaintenanceRecommendation.swift */; };
 		000000000000000000000093 /* RecallRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000084 /* RecallRecord.swift */; };
 		000000000000000000000094 /* ScanSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000085 /* ScanSession.swift */; };
@@ -36,6 +39,8 @@
 		000000000000000000000096 /* ScanRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000087 /* ScanRepository.swift */; };
 		000000000000000000000097 /* DomainModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000088 /* DomainModelTests.swift */; };
 		0000000000000000000000BE /* ScannerTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000BF /* ScannerTransport.swift */; };
+		0000000000000000000000CF /* OBDCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000D0 /* OBDCommand.swift */; };
+		0000000000000000000000D1 /* OBDCommandCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000D2 /* OBDCommandCodec.swift */; };
 		0000000000000000000000C0 /* ScannerProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C1 /* ScannerProfile.swift */; };
 		0000000000000000000000C2 /* ScannerProfileDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C3 /* ScannerProfileDetector.swift */; };
 		0000000000000000000000C4 /* ScannerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C5 /* ScannerSession.swift */; };
@@ -62,12 +67,16 @@
 		0000000000000000000000A6 /* OnboardingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingUITests.swift; sourceTree = "<group>"; };
 		0000000000000000000000AA /* GarageViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageViewModelTests.swift; sourceTree = "<group>"; };
 		0000000000000000000000BD /* ScannerSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerSessionTests.swift; sourceTree = "<group>"; };
+		0000000000000000000000CA /* OBDCommandCodecTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OBDCommandCodecTests.swift; sourceTree = "<group>"; };
+		0000000000000000000000CC /* DiagnosticDecoderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticDecoderTests.swift; sourceTree = "<group>"; };
 		0000000000000000000000AC /* GarageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageView.swift; sourceTree = "<group>"; };
 		0000000000000000000000AE /* GarageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageViewModel.swift; sourceTree = "<group>"; };
 		0000000000000000000000B9 /* VehicleCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleCardView.swift; sourceTree = "<group>"; };
 		0000000000000000000000BB /* AddVehicleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVehicleView.swift; sourceTree = "<group>"; };
 		0000000000000000000000B6 /* MockVehicleRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockVehicleRepository.swift; sourceTree = "<group>"; };
 		0000000000000000000000BF /* ScannerTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerTransport.swift; sourceTree = "<group>"; };
+		0000000000000000000000D0 /* OBDCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OBDCommand.swift; sourceTree = "<group>"; };
+		0000000000000000000000D2 /* OBDCommandCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OBDCommandCodec.swift; sourceTree = "<group>"; };
 		0000000000000000000000C1 /* ScannerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerProfile.swift; sourceTree = "<group>"; };
 		0000000000000000000000C3 /* ScannerProfileDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerProfileDetector.swift; sourceTree = "<group>"; };
 		0000000000000000000000C5 /* ScannerSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerSession.swift; sourceTree = "<group>"; };
@@ -75,6 +84,7 @@
 		000000000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		000000000000000000000081 /* Vehicle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vehicle.swift; sourceTree = "<group>"; };
 		000000000000000000000082 /* DiagnosticCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticCode.swift; sourceTree = "<group>"; };
+		0000000000000000000000CE /* DiagnosticDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticDecoder.swift; sourceTree = "<group>"; };
 		000000000000000000000083 /* MaintenanceRecommendation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceRecommendation.swift; sourceTree = "<group>"; };
 		000000000000000000000084 /* RecallRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecallRecord.swift; sourceTree = "<group>"; };
 		000000000000000000000085 /* ScanSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanSession.swift; sourceTree = "<group>"; };
@@ -229,6 +239,7 @@
 		0000000000000000000000A2 /* Diagnostics */ = {
 			isa = PBXGroup;
 			children = (
+				0000000000000000000000CE /* DiagnosticDecoder.swift */,
 				000000000000000000000082 /* DiagnosticCode.swift */,
 				000000000000000000000083 /* MaintenanceRecommendation.swift */,
 				000000000000000000000084 /* RecallRecord.swift */,
@@ -241,6 +252,8 @@
 		0000000000000000000000C8 /* Scanner */ = {
 			isa = PBXGroup;
 			children = (
+				0000000000000000000000D0 /* OBDCommand.swift */,
+				0000000000000000000000D2 /* OBDCommandCodec.swift */,
 				0000000000000000000000BF /* ScannerTransport.swift */,
 				0000000000000000000000C1 /* ScannerProfile.swift */,
 				0000000000000000000000C3 /* ScannerProfileDetector.swift */,
@@ -290,6 +303,8 @@
 				0000000000000000000000A4 /* AuthFlowTests.swift */,
 				0000000000000000000000AA /* GarageViewModelTests.swift */,
 				0000000000000000000000BD /* ScannerSessionTests.swift */,
+				0000000000000000000000CA /* OBDCommandCodecTests.swift */,
+				0000000000000000000000CC /* DiagnosticDecoderTests.swift */,
 				000000000000000000000088 /* DomainModelTests.swift */,
 			);
 			path = MotorMindTests;
@@ -421,12 +436,15 @@
 				0000000000000000000000BA /* AddVehicleView.swift in Sources */,
 				000000000000000000000090 /* Vehicle.swift in Sources */,
 				000000000000000000000091 /* DiagnosticCode.swift in Sources */,
+				0000000000000000000000CD /* DiagnosticDecoder.swift in Sources */,
 				000000000000000000000092 /* MaintenanceRecommendation.swift in Sources */,
 				000000000000000000000093 /* RecallRecord.swift in Sources */,
 				000000000000000000000094 /* ScanSession.swift in Sources */,
 				000000000000000000000095 /* VehicleRepository.swift in Sources */,
 				000000000000000000000096 /* ScanRepository.swift in Sources */,
 				0000000000000000000000BE /* ScannerTransport.swift in Sources */,
+				0000000000000000000000CF /* OBDCommand.swift in Sources */,
+				0000000000000000000000D1 /* OBDCommandCodec.swift in Sources */,
 				0000000000000000000000C0 /* ScannerProfile.swift in Sources */,
 				0000000000000000000000C2 /* ScannerProfileDetector.swift in Sources */,
 				0000000000000000000000C4 /* ScannerSession.swift in Sources */,
@@ -442,6 +460,8 @@
 				0000000000000000000000A3 /* AuthFlowTests.swift in Sources */,
 				0000000000000000000000A9 /* GarageViewModelTests.swift in Sources */,
 				0000000000000000000000BC /* ScannerSessionTests.swift in Sources */,
+				0000000000000000000000C9 /* OBDCommandCodecTests.swift in Sources */,
+				0000000000000000000000CB /* DiagnosticDecoderTests.swift in Sources */,
 				000000000000000000000097 /* DomainModelTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
