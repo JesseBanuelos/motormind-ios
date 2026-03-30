@@ -1,0 +1,12 @@
+.DS_Store
+
+# Xcode user state
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager
+.build/
+
+# Local environment files
+.env

@@ -1,0 +1,532 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000010 /* MotorMindApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000008 /* MotorMindApp.swift */; };
+		000000000000000000000011 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* AppEnvironment.swift */; };
+		000000000000000000000012 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000A /* AppRouter.swift */; };
+		000000000000000000000013 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000B /* RootTabView.swift */; };
+		000000000000000000000014 /* AppLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000C /* AppLaunchTests.swift */; };
+		000000000000000000000015 /* MotorMindUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* MotorMindUITests.swift */; };
+		000000000000000000000090 /* Vehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000081 /* Vehicle.swift */; };
+		000000000000000000000091 /* DiagnosticCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000082 /* DiagnosticCode.swift */; };
+		000000000000000000000092 /* MaintenanceRecommendation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000083 /* MaintenanceRecommendation.swift */; };
+		000000000000000000000093 /* RecallRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000084 /* RecallRecord.swift */; };
+		000000000000000000000094 /* ScanSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000085 /* ScanSession.swift */; };
+		000000000000000000000095 /* VehicleRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000086 /* VehicleRepository.swift */; };
+		000000000000000000000096 /* ScanRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000087 /* ScanRepository.swift */; };
+		000000000000000000000097 /* DomainModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000088 /* DomainModelTests.swift */; };
+		000000000000000000000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000008 /* MotorMindApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotorMindApp.swift; sourceTree = "<group>"; };
+		000000000000000000000009 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		00000000000000000000000A /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		00000000000000000000000B /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		00000000000000000000000C /* AppLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLaunchTests.swift; sourceTree = "<group>"; };
+		00000000000000000000000D /* MotorMind.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MotorMind.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000000E /* MotorMindTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MotorMindTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000016 /* MotorMindUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotorMindUITests.swift; sourceTree = "<group>"; };
+		000000000000000000000017 /* MotorMindUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MotorMindUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000081 /* Vehicle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vehicle.swift; sourceTree = "<group>"; };
+		000000000000000000000082 /* DiagnosticCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticCode.swift; sourceTree = "<group>"; };
+		000000000000000000000083 /* MaintenanceRecommendation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceRecommendation.swift; sourceTree = "<group>"; };
+		000000000000000000000084 /* RecallRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecallRecord.swift; sourceTree = "<group>"; };
+		000000000000000000000085 /* ScanSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanSession.swift; sourceTree = "<group>"; };
+		000000000000000000000086 /* VehicleRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleRepository.swift; sourceTree = "<group>"; };
+		000000000000000000000087 /* ScanRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanRepository.swift; sourceTree = "<group>"; };
+		000000000000000000000088 /* DomainModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModelTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000020 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000022 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000023 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000018 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000004 /* MotorMind */,
+				000000000000000000000007 /* MotorMindTests */,
+				00000000000000000000001A /* MotorMindUITests */,
+				000000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000D /* MotorMind.app */,
+				00000000000000000000000E /* MotorMindTests.xctest */,
+				000000000000000000000017 /* MotorMindUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* MotorMind */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* App */,
+				0000000000000000000000A0 /* Domain */,
+				000000000000000000000024 /* Resources */,
+				000000000000000000000006 /* Shared */,
+			);
+			path = MotorMind;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000A0 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				0000000000000000000000A1 /* Vehicles */,
+				0000000000000000000000A2 /* Diagnostics */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000A1 /* Vehicles */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000081 /* Vehicle.swift */,
+				000000000000000000000086 /* VehicleRepository.swift */,
+			);
+			path = Vehicles;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000A2 /* Diagnostics */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000082 /* DiagnosticCode.swift */,
+				000000000000000000000083 /* MaintenanceRecommendation.swift */,
+				000000000000000000000084 /* RecallRecord.swift */,
+				000000000000000000000085 /* ScanSession.swift */,
+				000000000000000000000087 /* ScanRepository.swift */,
+			);
+			path = Diagnostics;
+			sourceTree = "<group>";
+		};
+		000000000000000000000024 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000019 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		000000000000000000000005 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000008 /* MotorMindApp.swift */,
+				000000000000000000000009 /* AppEnvironment.swift */,
+				00000000000000000000000A /* AppRouter.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000006 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000F /* UI */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		00000000000000000000000F /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000B /* RootTabView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 /* MotorMindTests */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000C /* AppLaunchTests.swift */,
+				000000000000000000000088 /* DomainModelTests.swift */,
+			);
+			path = MotorMindTests;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001A /* MotorMindUITests */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000016 /* MotorMindUITests.swift */,
+			);
+			path = MotorMindUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000030 /* MotorMind */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000071 /* Build configuration list for PBXNativeTarget "MotorMind" */;
+			buildPhases = (
+				000000000000000000000020 /* Frameworks */,
+				000000000000000000000023 /* Resources */,
+				000000000000000000000040 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MotorMind;
+			productName = MotorMind;
+			productReference = 00000000000000000000000D /* MotorMind.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000031 /* MotorMindTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000072 /* Build configuration list for PBXNativeTarget "MotorMindTests" */;
+			buildPhases = (
+				000000000000000000000021 /* Frameworks */,
+				000000000000000000000041 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000050 /* PBXTargetDependency */,
+			);
+			name = MotorMindTests;
+			productName = MotorMindTests;
+			productReference = 00000000000000000000000E /* MotorMindTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		000000000000000000000032 /* MotorMindUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000073 /* Build configuration list for PBXNativeTarget "MotorMindUITests" */;
+			buildPhases = (
+				000000000000000000000022 /* Frameworks */,
+				000000000000000000000042 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MotorMindUITests;
+			productName = MotorMindUITests;
+			productReference = 000000000000000000000017 /* MotorMindUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					000000000000000000000030 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					000000000000000000000031 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 000000000000000000000030;
+					};
+					000000000000000000000032 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 000000000000000000000030;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000070 /* Build configuration list for PBXProject "MotorMind" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000030 /* MotorMind */,
+				000000000000000000000031 /* MotorMindTests */,
+				000000000000000000000032 /* MotorMindUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000040 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000010 /* MotorMindApp.swift in Sources */,
+				000000000000000000000011 /* AppEnvironment.swift in Sources */,
+				000000000000000000000012 /* AppRouter.swift in Sources */,
+				000000000000000000000013 /* RootTabView.swift in Sources */,
+				000000000000000000000090 /* Vehicle.swift in Sources */,
+				000000000000000000000091 /* DiagnosticCode.swift in Sources */,
+				000000000000000000000092 /* MaintenanceRecommendation.swift in Sources */,
+				000000000000000000000093 /* RecallRecord.swift in Sources */,
+				000000000000000000000094 /* ScanSession.swift in Sources */,
+				000000000000000000000095 /* VehicleRepository.swift in Sources */,
+				000000000000000000000096 /* ScanRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000041 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000014 /* AppLaunchTests.swift in Sources */,
+				000000000000000000000097 /* DomainModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000042 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000015 /* MotorMindUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000050 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000030 /* MotorMind */;
+			targetProxy = 000000000000000000000051 /* PBXContainerItemProxy */;
+		};
+		000000000000000000000051 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000030;
+			remoteInfo = MotorMind;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000060 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motormind.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motormind.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		000000000000000000000062 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motormind.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MotorMind.app/MotorMind";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				ENABLE_TESTING_SEARCH_PATHS = YES;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		000000000000000000000063 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motormind.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MotorMind.app/MotorMind";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				ENABLE_TESTING_SEARCH_PATHS = YES;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000064 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motormind.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000065 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.motormind.app.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000070 /* Build configuration list for PBXProject "MotorMind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000060 /* Debug */,
+				000000000000000000000061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000071 /* Build configuration list for PBXNativeTarget "MotorMind" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000060 /* Debug */,
+				000000000000000000000061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000072 /* Build configuration list for PBXNativeTarget "MotorMindTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000062 /* Debug */,
+				000000000000000000000063 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000073 /* Build configuration list for PBXNativeTarget "MotorMindUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000064 /* Debug */,
+				000000000000000000000065 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
