@@ -21,6 +21,7 @@
 		0000000000000000000000A3 /* AuthFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A4 /* AuthFlowTests.swift */; };
 		0000000000000000000000A5 /* OnboardingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000A6 /* OnboardingUITests.swift */; };
 		0000000000000000000000A9 /* GarageViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000AA /* GarageViewModelTests.swift */; };
+		0000000000000000000000BC /* ScannerSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000BD /* ScannerSessionTests.swift */; };
 		0000000000000000000000AB /* GarageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000AC /* GarageView.swift */; };
 		0000000000000000000000AD /* GarageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000AE /* GarageViewModel.swift */; };
 		0000000000000000000000AF /* VehicleCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000B9 /* VehicleCardView.swift */; };
@@ -34,6 +35,11 @@
 		000000000000000000000095 /* VehicleRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000086 /* VehicleRepository.swift */; };
 		000000000000000000000096 /* ScanRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000087 /* ScanRepository.swift */; };
 		000000000000000000000097 /* DomainModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000088 /* DomainModelTests.swift */; };
+		0000000000000000000000BE /* ScannerTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000BF /* ScannerTransport.swift */; };
+		0000000000000000000000C0 /* ScannerProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C1 /* ScannerProfile.swift */; };
+		0000000000000000000000C2 /* ScannerProfileDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C3 /* ScannerProfileDetector.swift */; };
+		0000000000000000000000C4 /* ScannerSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C5 /* ScannerSession.swift */; };
+		0000000000000000000000C6 /* MockScannerTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0000000000000000000000C7 /* MockScannerTransport.swift */; };
 		000000000000000000000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -55,11 +61,17 @@
 		0000000000000000000000A4 /* AuthFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthFlowTests.swift; sourceTree = "<group>"; };
 		0000000000000000000000A6 /* OnboardingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingUITests.swift; sourceTree = "<group>"; };
 		0000000000000000000000AA /* GarageViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageViewModelTests.swift; sourceTree = "<group>"; };
+		0000000000000000000000BD /* ScannerSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerSessionTests.swift; sourceTree = "<group>"; };
 		0000000000000000000000AC /* GarageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageView.swift; sourceTree = "<group>"; };
 		0000000000000000000000AE /* GarageViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageViewModel.swift; sourceTree = "<group>"; };
 		0000000000000000000000B9 /* VehicleCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleCardView.swift; sourceTree = "<group>"; };
 		0000000000000000000000BB /* AddVehicleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddVehicleView.swift; sourceTree = "<group>"; };
 		0000000000000000000000B6 /* MockVehicleRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockVehicleRepository.swift; sourceTree = "<group>"; };
+		0000000000000000000000BF /* ScannerTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerTransport.swift; sourceTree = "<group>"; };
+		0000000000000000000000C1 /* ScannerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerProfile.swift; sourceTree = "<group>"; };
+		0000000000000000000000C3 /* ScannerProfileDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerProfileDetector.swift; sourceTree = "<group>"; };
+		0000000000000000000000C5 /* ScannerSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerSession.swift; sourceTree = "<group>"; };
+		0000000000000000000000C7 /* MockScannerTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockScannerTransport.swift; sourceTree = "<group>"; };
 		000000000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		000000000000000000000081 /* Vehicle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vehicle.swift; sourceTree = "<group>"; };
 		000000000000000000000082 /* DiagnosticCode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticCode.swift; sourceTree = "<group>"; };
@@ -179,6 +191,7 @@
 				0000000000000000000000A8 /* MockAuthSessionStore.swift */,
 				00000000000000000000009F /* MockAuthService.swift */,
 				0000000000000000000000B6 /* MockVehicleRepository.swift */,
+				0000000000000000000000C7 /* MockScannerTransport.swift */,
 			);
 			path = Mocks;
 			sourceTree = "<group>";
@@ -199,6 +212,7 @@
 			children = (
 				0000000000000000000000A1 /* Vehicles */,
 				0000000000000000000000A2 /* Diagnostics */,
+				0000000000000000000000C8 /* Scanner */,
 			);
 			path = Domain;
 			sourceTree = "<group>";
@@ -222,6 +236,17 @@
 				000000000000000000000087 /* ScanRepository.swift */,
 			);
 			path = Diagnostics;
+			sourceTree = "<group>";
+		};
+		0000000000000000000000C8 /* Scanner */ = {
+			isa = PBXGroup;
+			children = (
+				0000000000000000000000BF /* ScannerTransport.swift */,
+				0000000000000000000000C1 /* ScannerProfile.swift */,
+				0000000000000000000000C3 /* ScannerProfileDetector.swift */,
+				0000000000000000000000C5 /* ScannerSession.swift */,
+			);
+			path = Scanner;
 			sourceTree = "<group>";
 		};
 		000000000000000000000024 /* Resources */ = {
@@ -264,6 +289,7 @@
 				00000000000000000000000C /* AppLaunchTests.swift */,
 				0000000000000000000000A4 /* AuthFlowTests.swift */,
 				0000000000000000000000AA /* GarageViewModelTests.swift */,
+				0000000000000000000000BD /* ScannerSessionTests.swift */,
 				000000000000000000000088 /* DomainModelTests.swift */,
 			);
 			path = MotorMindTests;
@@ -400,6 +426,11 @@
 				000000000000000000000094 /* ScanSession.swift in Sources */,
 				000000000000000000000095 /* VehicleRepository.swift in Sources */,
 				000000000000000000000096 /* ScanRepository.swift in Sources */,
+				0000000000000000000000BE /* ScannerTransport.swift in Sources */,
+				0000000000000000000000C0 /* ScannerProfile.swift in Sources */,
+				0000000000000000000000C2 /* ScannerProfileDetector.swift in Sources */,
+				0000000000000000000000C4 /* ScannerSession.swift in Sources */,
+				0000000000000000000000C6 /* MockScannerTransport.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -410,6 +441,7 @@
 				000000000000000000000014 /* AppLaunchTests.swift in Sources */,
 				0000000000000000000000A3 /* AuthFlowTests.swift in Sources */,
 				0000000000000000000000A9 /* GarageViewModelTests.swift in Sources */,
+				0000000000000000000000BC /* ScannerSessionTests.swift in Sources */,
 				000000000000000000000097 /* DomainModelTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
